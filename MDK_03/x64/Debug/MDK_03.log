@@ -1,0 +1,3 @@
+﻿  MDK_03.cpp
+C:\Users\st312-09\Desktop\MDK_03\MDK_03\MDK_03.cpp(51,15): warning C4244: аргумент: преобразование "time_t" в "unsigned int", возможна потеря данных
+  MDK_03.vcxproj -> C:\Users\st312-09\Desktop\MDK_03\x64\Debug\MDK_03.exe
